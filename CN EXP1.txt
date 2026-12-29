@@ -1,0 +1,172 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Ajay>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2401:4900:9799:86e5:5bde:b2ed:9445:d11d
+   Temporary IPv6 Address. . . . . . : 2401:4900:9799:86e5:7d4f:600c:5e2e:8e0e
+   Link-local IPv6 Address . . . . . : fe80::35fa:894:25e7:39f9%12
+   IPv4 Address. . . . . . . . . . . : 172.20.10.2
+   Subnet Mask . . . . . . . . . . . : 255.255.255.240
+   Default Gateway . . . . . . . . . : fe80::c6a:c4ff:fea7:2e64%12
+                                       172.20.10.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\Ajay>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-C52SJ74K
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-AB-EA-32-87
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 26-B2-B9-9B-86-79
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 2A-B2-B9-9B-86-79
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 24-B2-B9-9B-86-79
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:9799:86e5:5bde:b2ed:9445:d11d(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:9799:86e5:7d4f:600c:5e2e:8e0e(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::35fa:894:25e7:39f9%12(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.20.10.2(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.240
+   Lease Obtained. . . . . . . . . . : 29 December 2026 17:03:26
+   Lease Expires . . . . . . . . . . : 29 December 2026 18:03:26
+   Default Gateway . . . . . . . . . : fe80::c6a:c4ff:fea7:2e64%12
+                                       172.20.10.1
+   DHCP Server . . . . . . . . . . . : 172.20.10.1
+   DHCPv6 IAID . . . . . . . . . . . : 103068345
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-01-5B-99-00-DE-AB-CA-95-53
+   DNS Servers . . . . . . . . . . . : fe80::c6a:c4ff:fea7:2e64%12
+                                       172.20.10.1
+                                       fe80::c6a:c4ff:fea7:2e64%12
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 24-B2-B9-9B-86-7A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\Ajay>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Ajay>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Reply from 125.21.51.125: Destination net unreachable.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 1, Lost = 3 (75% loss),
+
+C:\Users\Ajay>ping8.8.8.8
+'ping8.8.8.8' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Ajay>nslookup google.com
+Server:  UnKnown
+Address:  fe80::c6a:c4ff:fea7:2e64
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:808::200e
+          172.217.24.110
+
+
+C:\Users\Ajay>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:808::200e]
+over a maximum of 30 hops:
+
+  1     3 ms     2 ms     2 ms  2401:4900:9799:86e5:c505:1235:a8df:2d52
+  2    98 ms   298 ms    87 ms  2401:4900:1:a819::2
+  3   102 ms    28 ms    73 ms  2401:4900:1:a88a::5
+  4    26 ms    30 ms    27 ms  2401:4900:1:a88a::1
+  5     *        *        *     Request timed out.
+  6    51 ms    57 ms    55 ms  2404:a800:3a00:2::c1
+  7   278 ms   299 ms   225 ms  2404:a800::92
+  8   133 ms    94 ms   100 ms  pnmaaa-aq-in-x0e.1e100.net [2404:6800:4007:808::200e]
+
+Trace complete.
+
+C:\Users\Ajay>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+24-B2-B9-9B-86-7A   Media disconnected
+24-B2-B9-9B-86-79   \Device\Tcpip_{B09B1FFE-39C0-4A9A-AE10-AEA6BF8269EE}
+00-FF-AB-EA-32-87   Media disconnected
+
+C:\Users\Ajay>
